@@ -7,6 +7,11 @@ export type BlogPostMeta = {
 
 export const POSTS_INDEX: BlogPostMeta[] = [
   {
+    slug: "how-much-do-dentures-cost-in-2026",
+    publishedAt: "2026-10-21",
+    authorSlug: "emily-roberts",
+  },
+  {
     slug: "spark-vs-invisalign-cost-comfort-treatment-time",
     publishedAt: "2026-05-10",
     authorSlug: "dr-sarah-mitchell",
