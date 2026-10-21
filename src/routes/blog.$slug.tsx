@@ -22,6 +22,7 @@ import sparkVsInvisalign from "@/content/blog/spark-vs-invisalign.md?raw";
 import rootCanalTiming from "@/content/blog/how-long-does-a-root-canal-take.md?raw";
 import implantVsBridge from "@/content/blog/dental-implant-vs-bridge-cost-lifespan-pain-2026.md?raw";
 import fullSetCost from "@/content/blog/full-set-dental-implants-cost.md?raw";
+import denturesCost from "@/content/blog/how-much-do-dentures-cost-in-2026.md?raw";
 import {
   ArrowRight,
   BadgeCheck,
@@ -37,6 +38,7 @@ import {
 
 // Blog post body content keyed by slug.
 const POST_MARKDOWN: Record<string, string> = {
+  "how-much-do-dentures-cost-in-2026": denturesCost,
   "spark-vs-invisalign-cost-comfort-treatment-time": sparkVsInvisalign,
   "how-long-does-a-root-canal-take-timing-by-tooth": rootCanalTiming,
   "dental-implant-vs-bridge-cost-lifespan-pain-2026": implantVsBridge,
@@ -109,16 +111,17 @@ export const Route = createFileRoute("/blog/$slug")({
     const cover = extractCover(POST_MARKDOWN[post.slug] ?? "");
     return {
       meta: [
-        { title: `${post.title} | ImplantCost` },
-        { name: "description", content: post.excerpt },
+        { title: post.metaTitle ?? `${post.title} | ImplantCost` },
+        { name: "description", content: post.metaDescription ?? post.excerpt },
         { name: "robots", content: "index,follow" },
-        { property: "og:title", content: post.title },
-        { property: "og:description", content: post.excerpt },
+        { property: "og:title", content: post.metaTitle ?? post.title },
+        { property: "og:description", content: post.metaDescription ?? post.excerpt },
+        { property: "og:url", content: `https://dentalimplantcalculator.lovable.app/blog/${post.slug}` },
         { property: "og:type", content: "article" },
         ...(cover ? [{ property: "og:image", content: cover }] : []),
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "canonical", href: `/blog/${post.slug}` }],
+      links: [{ rel: "canonical", href: `https://dentalimplantcalculator.lovable.app/blog/${post.slug}` }],
       scripts: author
         ? [
             {

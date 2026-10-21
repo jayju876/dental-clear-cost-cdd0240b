@@ -99,6 +99,8 @@ export type BlogPost = {
   slug: string;
   title: string;
   excerpt: string;
+  metaTitle?: string;
+  metaDescription?: string;
   tag: string;
   read: string;
   publishedAt: string; // ISO
@@ -107,6 +109,17 @@ export type BlogPost = {
 };
 
 export const POSTS: BlogPost[] = [
+  {
+    slug: "how-much-do-dentures-cost-in-2026",
+    title: "How Much Do Dentures Cost in 2026?",
+    excerpt: "Compare U.S. denture prices in 2026, including full, partial, porcelain and implant-supported options, insurance coverage and ways to save.",
+    metaTitle: "How Much Do Dentures Cost in 2026? | ImplantCost",
+    metaDescription: "Explore denture costs in 2026. Compare full, partial, porcelain and implant-supported dentures, insurance coverage, extra fees and ways to save.",
+    tag: "Costs",
+    read: "4 min",
+    publishedAt: "2026-10-21",
+    authorSlug: "emily-roberts",
+  },
   {
     slug: "spark-vs-invisalign-cost-comfort-treatment-time",
     title: "Spark vs Invisalign: Cost, Comfort & Treatment Time",
