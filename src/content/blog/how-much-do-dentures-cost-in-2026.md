@@ -21,6 +21,7 @@ biologyinsights
 | Immediate dentures | $1,500 – $4,000 | Wearing teeth the day of extraction |
 | Porcelain dentures | $2,000 – $5,000 | Natural look, stain resistance |
 | Implant-supported | $4,000 – $15,000+ | Maximum stability  |
+
 coveredusa.org
  +5
 ## Porcelain Dentures Prices
