@@ -77,7 +77,7 @@ function Home() {
         <div className="home-hero-shade absolute inset-0" aria-hidden="true" />
         <div className="home-width relative z-10 py-16 md:py-20">
           <p className="home-eyebrow flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-secondary" /> Clarity before your next appointment</p>
-          <h1 className="mt-6 max-w-2xl text-4xl font-semibold leading-[1.12] md:text-6xl">Dental Implant<br />Cost Calculator<span className="home-serif mt-2 block text-secondary">A confident start.</span></h1>
+          <h1 className="mt-6 max-w-2xl text-4xl font-semibold leading-[1.12] md:text-6xl">Dental Implants<br />Cost Calculator<span className="home-serif mt-2 block text-secondary">A confident start.</span></h1>
           <p className="mt-6 max-w-md text-base leading-7 text-muted-foreground">Understand your single tooth or full mouth implant costs. Get a personalized estimate, explore your options, and take your next step with confidence.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button size="lg" onClick={startEstimate} className="home-pill h-12 bg-primary text-primary-foreground hover:bg-primary/90">Calculate my cost <ArrowUpRight /></Button>
@@ -98,8 +98,8 @@ function Home() {
 
       <section id="estimate-tool" className="home-section home-width scroll-mt-24">
         <div className="home-section-heading">
-          <div><p className="home-eyebrow">Your treatment. Your budget.</p><h2 className="home-heading mt-3">Dental Implant<br className="hidden md:block" /> Cost Calculator</h2></div>
-          <p className="max-w-sm text-sm leading-7 text-muted-foreground">Start with your location, then choose your treatment and materials. See an estimated range before you commit.</p>
+          <div><p className="home-eyebrow">Your treatment. Your budget.</p><h2 className="home-heading mt-3">Dental Implants<br className="hidden md:block" /> Cost Calculator</h2></div>
+          <p className="max-w-sm text-sm leading-7 text-muted-foreground">This dental implant cost calculator guides you through the steps to calculate dental implant costs, then shows a personalized range.</p>
         </div>
         <div className="homepage-calculator mt-7"><CalculatorPage embedded /></div>
         <p className="mt-5 max-w-2xl text-xs leading-6 text-muted-foreground">Estimates are for budgeting, not a clinical quote. Your dentist will confirm suitability and final costs after an examination.</p>
@@ -125,7 +125,7 @@ function Home() {
       </section>
 
       <section className="home-section home-width">
-        <div className="home-section-heading"><h2 className="home-heading">Less uncertainty.<br />More clarity.</h2><Link to="/calculators" className="inline-flex items-center gap-2 text-sm text-secondary">Explore all calculators <ArrowUpRight className="h-4 w-4" /></Link></div>
+        <div className="home-section-heading"><h2 className="home-heading">More clarity with a<br />Dental Implants Cost Calculator.</h2><Link to="/calculators" className="inline-flex items-center gap-2 text-sm text-secondary">Explore all calculators <ArrowUpRight className="h-4 w-4" /></Link></div>
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {benefits.map((item, index) => <article key={item.title} className="rounded-lg border border-border bg-card p-6"><div className="flex items-center justify-between text-secondary"><item.icon className="h-5 w-5" /><span className="text-xs text-muted-foreground">0{index + 1}</span></div><h3 className="mt-7 text-base font-semibold">{item.title}</h3><p className="mt-3 text-sm leading-6 text-muted-foreground">{item.body}</p></article>)}
         </div>
@@ -144,7 +144,7 @@ function Home() {
 
       <section className="home-section home-width border-t border-border" aria-label="Dental implant cost guide">
         <div className="home-section-heading">
-          <div><p className="home-eyebrow">Dental implant cost guide</p><h2 className="home-heading mt-3">Your dental implants<br />cost guide for 2026.</h2></div>
+          <div><p className="home-eyebrow">Dental implant cost guide</p><h2 className="home-heading mt-3">Dental Implants Cost Calculator:<br />your 2026 cost guide.</h2></div>
           <p className="max-w-sm text-sm leading-7 text-muted-foreground">How much should a dental implant cost? Our dental implants cost calculator answers that with clear, personalized numbers.</p>
         </div>
         <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
