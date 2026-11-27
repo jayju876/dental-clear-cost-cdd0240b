@@ -11,15 +11,18 @@ import patient from '@/assets/smiling-patient.jpg';
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Dental Implants Cost Calculator (2026) – Estimate Your Implant Cost Instantly" },
-      { name: "description", content: "Use our free dental implants cost calculator to understand the steps to calculate dental implant costs for single tooth, All-on-4, and full mouth treatment in the USA. Get an instant personalized estimate." },
-      { property: "og:title", content: "Dental Implants Cost Calculator (2026) – Instant US Estimate" },
-      { property: "og:description", content: "Free dental implant cost calculator for the USA — estimate single tooth implant cost, full mouth dental implant cost, and permanent implant cost with or without insurance." },
+      { title: "Dental Implants Cost Calculator | Free US Estimate" },
+      { name: "description", content: "Use a free dental implants cost calculator to follow the steps to calculate dental implant costs for single-tooth, All-on-4, and full-mouth treatment in the US." },
+      { property: "og:title", content: "Dental Implants Cost Calculator | Free US Estimate" },
+      { property: "og:description", content: "Estimate single-tooth, All-on-4, and full-mouth dental implant costs with a free personalized US calculator." },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: clinic },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "keywords", content: "dental implants cost calculator, dental implant cost calculator, calculator implants, recovery time and cost estimates for dental implants, dental implant quotes, dental implant cost 2026, tooth transplant cost, dental titanium implants cost, how much should a dental implant cost, implant cost, average cost dental implant us 2026, average cost of dental implants 2026, average cost dental implants us 2026, abutment and crown cost, dental implant cost us average 2026, estimated dental costs for implants, estimated cost of a dental implant, titanium dental implant cost, dental implant cost guide, average cost dental implant united states 2026, value of dental implants, cost to replace tooth, cost of dental implants 2025, price of tooth replacement, dental implants cost guide, estimated cost for dental implants, dental abutment cost" },
+      { name: "twitter:title", content: "Dental Implants Cost Calculator | Free US Estimate" },
+      { name: "twitter:description", content: "Estimate dental implant costs with a free personalized US calculator." },
+      { name: "twitter:image", content: clinic },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://dentalimplantcalculators.com/" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -73,7 +76,7 @@ function Home() {
   return (
     <div className="editorial-home bg-background text-foreground">
       <section className="home-hero relative isolate overflow-hidden">
-        <img src={clinic} alt="Dentist and patient discussing a dental implant in a clinic" className="absolute inset-0 h-full w-full object-cover" fetchPriority="high" />
+        <img src={clinic} alt="Dentist and patient discussing a dental implant in a clinic" width={1600} height={1100} className="absolute inset-0 h-full w-full object-cover" fetchPriority="high" />
         <div className="home-hero-shade absolute inset-0" aria-hidden="true" />
         <div className="home-width relative z-10 py-16 md:py-20">
           <p className="home-eyebrow flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-secondary" /> Clarity before your next appointment</p>
@@ -112,12 +115,12 @@ function Home() {
         </div>
         <div className="mt-8 grid gap-5 md:grid-cols-2">
           <Link to="/blog/$slug" params={{ slug: 'typical-cost-full-set-dental-implants' }} className="home-story group relative overflow-hidden rounded-lg">
-            <img src={allOn4} alt="Full-arch dental implant restoration" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+            <img src={allOn4} alt="Full-arch dental implant restoration" width={1400} height={1000} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
             <div className="home-story-shade absolute inset-0" />
             <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-6 p-6"><div><p className="text-xs text-primary-foreground/70">Full mouth restoration</p><h3 className="mt-2 max-w-xs text-xl font-medium text-primary-foreground">What does a full set of dental implants cost?</h3></div><span className="home-arrow"><ArrowUpRight className="h-5 w-5" /></span></div>
           </Link>
           <Link to="/blog/$slug" params={{ slug: 'dental-implant-vs-bridge-cost-lifespan-pain-2026' }} className="home-story group relative overflow-hidden rounded-lg">
-            <img src={patient} alt="Smiling patient" className="h-full w-full object-cover object-[center_35%] transition-transform duration-500 group-hover:scale-105" loading="lazy" />
+            <img src={patient} alt="Smiling patient" width={1200} height={1400} className="h-full w-full object-cover object-[center_35%] transition-transform duration-500 group-hover:scale-105" loading="lazy" />
             <div className="home-story-shade absolute inset-0" />
             <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-6 p-6"><div><p className="text-xs text-primary-foreground/70">Compare your options</p><h3 className="mt-2 max-w-xs text-xl font-medium text-primary-foreground">Dental implant or bridge: which is right for you?</h3></div><span className="home-arrow"><ArrowUpRight className="h-5 w-5" /></span></div>
           </Link>
@@ -133,9 +136,9 @@ function Home() {
 
       <section className="home-section home-width border-t border-border">
         <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
-          <img src={clinic} alt="Dental care professional explaining an implant to a patient" className="aspect-[5/4] w-full rounded-lg object-cover" loading="lazy" />
+          <img src={clinic} alt="Dental care professional explaining an implant to a patient" width={1600} height={1100} className="aspect-[5/4] w-full rounded-lg object-cover" loading="lazy" />
           <div><p className="home-eyebrow">People behind the perspective</p><h2 className="home-heading mt-3">Better information.<br />Better conversations.</h2><p className="mt-5 max-w-md text-sm leading-7 text-muted-foreground">Our dental and patient-finance authors help you understand treatment options, costs and the questions to bring to your dentist.</p>
-            <div className="mt-6 flex items-center gap-4"><div className="flex -space-x-3">{AUTHORS.map(author => <Link key={author.slug} to="/author/$slug" params={{ slug: author.slug }} title={author.name}><img src={author.image} alt={author.name} className="h-10 w-10 rounded-full border-2 border-background object-cover" loading="lazy" /></Link>)}</div><span className="text-xs text-muted-foreground">Four editorial perspectives</span></div>
+            <div className="mt-6 flex items-center gap-4"><div className="flex -space-x-3">{AUTHORS.map(author => <Link key={author.slug} to="/author/$slug" params={{ slug: author.slug }} title={author.name}><img src={author.image} alt={author.name} width={40} height={40} className="h-10 w-10 rounded-full border-2 border-background object-cover" loading="lazy" /></Link>)}</div><span className="text-xs text-muted-foreground">Four editorial perspectives</span></div>
             <ul className="mt-6 space-y-3 text-sm">{['Treatment options explained clearly', 'Costs and financing in context', 'An estimate, not a substitute for care'].map(text => <li key={text} className="flex items-center gap-3"><Check className="h-4 w-4 text-secondary" />{text}</li>)}</ul>
             <Button asChild size="lg" className="home-pill mt-7"><Link to="/about">Meet our authors <ArrowUpRight /></Link></Button>
           </div>
@@ -181,7 +184,7 @@ function Home() {
       </section>
 
       <section className="home-closing relative isolate overflow-hidden text-center">
-        <img src={clinic} alt="" className="absolute inset-0 h-full w-full object-cover" loading="lazy" /><div className="home-closing-shade absolute inset-0" aria-hidden="true" />
+        <img src={clinic} alt="" width={1600} height={1100} className="absolute inset-0 h-full w-full object-cover" loading="lazy" /><div className="home-closing-shade absolute inset-0" aria-hidden="true" />
         <div className="home-width relative z-10 py-20 md:py-24"><p className="home-eyebrow">Your next chapter starts with clarity</p><h2 className="mt-4 text-4xl font-medium md:text-5xl">Let’s plan your smile.</h2><p className="mx-auto mt-5 max-w-md text-sm leading-7 text-muted-foreground">Find your estimated dental implant cost and move forward with a clearer picture of your options.</p><div className="mt-7 flex flex-wrap justify-center gap-3"><Button onClick={startEstimate} size="lg" className="home-pill h-12">Get my estimate <ArrowUpRight /></Button><Button asChild variant="outline" size="lg" className="home-pill h-12 bg-background/60"><Link to="/contact">Get in touch <HeartHandshake /></Link></Button></div></div>
       </section>
     </div>
