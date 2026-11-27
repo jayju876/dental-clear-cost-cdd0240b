@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { StickyCTA } from "@/components/site/StickyCTA";
+import { CookieConsent } from "@/components/site/CookieConsent";
 import { GoogleTagManager } from "@/components/site/GoogleTagManager";
 import { GoogleAnalytics } from "@/components/site/GoogleAnalytics";
 import { CustomCodeInjector } from "@/components/site/CustomCodeInjector";
@@ -156,6 +157,7 @@ function RootComponent() {
             </main>
             <Footer />
             <StickyCTA />
+            <CookieConsent />
             <Toaster richColors position="top-center" />
           </div>
         )}
