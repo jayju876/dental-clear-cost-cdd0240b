@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Dental Implants Cost Calculator (2026) – Estimate Your Implant Cost Instantly" },
-      { name: "description", content: "Use our free dental implant cost calculator to estimate single tooth, All-on-4, and full mouth dental implant costs in the USA. Instant personalized estimates." },
+      { name: "description", content: "Use our free dental implants cost calculator to understand the steps to calculate dental implant costs for single tooth, All-on-4, and full mouth treatment in the USA. Get an instant personalized estimate." },
       { property: "og:title", content: "Dental Implants Cost Calculator (2026) – Instant US Estimate" },
       { property: "og:description", content: "Free dental implant cost calculator for the USA — estimate single tooth implant cost, full mouth dental implant cost, and permanent implant cost with or without insurance." },
       { property: "og:type", content: "website" },
@@ -78,7 +78,7 @@ function Home() {
         <div className="home-width relative z-10 py-16 md:py-20">
           <p className="home-eyebrow flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-secondary" /> Clarity before your next appointment</p>
           <h1 className="mt-6 max-w-2xl text-4xl font-semibold leading-[1.12] md:text-6xl">Dental Implants<br />Cost Calculator<span className="home-serif mt-2 block text-secondary">A confident start.</span></h1>
-          <p className="mt-6 max-w-md text-base leading-7 text-muted-foreground">Understand your single tooth or full mouth implant costs. Get a personalized estimate, explore your options, and take your next step with confidence.</p>
+          <p className="mt-6 max-w-md text-base leading-7 text-muted-foreground">Use our dental implant cost calculator to understand your single tooth or full mouth implant costs. Follow the steps to calculate dental implant costs, compare your options, and take your next step with confidence.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button size="lg" onClick={startEstimate} className="home-pill h-12 bg-primary text-primary-foreground hover:bg-primary/90">Calculate my cost <ArrowUpRight /></Button>
             <Button asChild variant="outline" size="lg" className="home-pill h-12 border-border bg-background/60 hover:bg-muted"><Link to="/about">Meet ImplantCost <ArrowRight /></Link></Button>
