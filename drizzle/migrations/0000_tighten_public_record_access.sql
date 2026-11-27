@@ -1,0 +1,10 @@
+DROP POLICY IF EXISTS "Authors public read" ON public.cms_authors;
+DROP POLICY IF EXISTS "Admins manage authors" ON public.cms_authors;
+CREATE POLICY "CMS users read authors" ON public.cms_authors FOR SELECT TO authenticated USING ((select public.is_cms_user((select auth.uid()))) OR (select public.has_any_role((select auth.uid()), ARRAY['super_admin'::public.app_role, 'admin'::public.app_role])));
+CREATE POLICY "Admins create authors" ON public.cms_authors FOR INSERT TO authenticated WITH CHECK ((select public.has_any_role((select auth.uid()), ARRAY['super_admin'::public.app_role, 'admin'::public.app_role])));
+CREATE POLICY "Admins update authors" ON public.cms_authors FOR UPDATE TO authenticated USING ((select public.has_any_role((select auth.uid()), ARRAY['super_admin'::public.app_role, 'admin'::public.app_role]))) WITH CHECK ((select public.has_any_role((select auth.uid()), ARRAY['super_admin'::public.app_role, 'admin'::public.app_role])));
+CREATE POLICY "Admins delete authors" ON public.cms_authors FOR DELETE TO authenticated USING ((select public.has_any_role((select auth.uid()), ARRAY['super_admin'::public.app_role, 'admin'::public.app_role])));
+DROP POLICY IF EXISTS "Media public read" ON public.media_assets;
+CREATE POLICY "CMS users read media" ON public.media_assets FOR SELECT TO authenticated USING ((select public.is_cms_user((select auth.uid()))));
+DROP POLICY IF EXISTS "Anyone can submit a lead" ON public.leads;
+CREATE POLICY "Validated contact form submissions" ON public.leads FOR INSERT TO anon, authenticated WITH CHECK (length(btrim(full_name)) BETWEEN 1 AND 100 AND length(btrim(email)) BETWEEN 3 AND 255 AND email ~* '^[^[:space:]@]+@[^[:space:]@]+[.][^[:space:]@]+$' AND (phone IS NULL OR length(btrim(phone)) <= 40) AND (subject IS NULL OR length(btrim(subject)) <= 150) AND length(btrim(message)) BETWEEN 1 AND 2000 AND status = 'new'::public.lead_status AND source = 'contact_form' AND notes IS NULL);
