@@ -168,29 +168,30 @@
 
 /* Reference-inspired homepage; deliberately isolated from the public CMS theme. */
 .editorial-home {
-  --background: oklch(0.15 0.014 260);
-  --foreground: oklch(0.96 0.003 255);
-  --card: oklch(0.19 0.014 260);
+  --background: oklch(0.984 0.003 247.858);
+  --foreground: oklch(0.21 0.04 265.75);
+  --card: oklch(1 0 0);
   --card-foreground: var(--foreground);
-  --muted: oklch(0.19 0.014 260);
-  --muted-foreground: oklch(0.73 0.012 255);
-  --primary: oklch(0.77 0.12 246);
-  --primary-foreground: oklch(0.16 0.014 260);
-  --secondary: oklch(0.77 0.12 246);
-  --secondary-foreground: var(--primary-foreground);
-  --border: oklch(0.29 0.012 260);
+  --muted: oklch(0.961 0.014 263);
+  --muted-foreground: oklch(0.48 0.035 257);
+  --primary: oklch(0.564 0.205 262.4);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.564 0.205 262.4);
+  --secondary-foreground: oklch(1 0 0);
+  --border: oklch(0.92 0.013 255.5);
   --input: var(--border);
   --ring: var(--secondary);
-  --accent: oklch(0.25 0.025 246);
+  --accent: oklch(0.961 0.014 263);
   --accent-foreground: var(--foreground);
+  --home-overlay: oklch(1 0 0);
   font-family: 'Inter', sans-serif;
   letter-spacing: 0;
 }
 .editorial-home h1, .editorial-home h2, .editorial-home h3 { letter-spacing: 0; }
 .home-width { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
 .home-hero { min-height: 555px; }
-.home-hero > img { object-position: 80% center; }
-.home-hero-shade { background: linear-gradient(90deg, var(--home-overlay) 6%, color-mix(in oklab, var(--home-overlay) 97%, transparent) 33%, color-mix(in oklab, var(--home-overlay) 74%, transparent) 52%, color-mix(in oklab, var(--home-overlay) 5%, transparent) 100%); }
+.home-hero > img { object-position: 80% center; opacity: 0.18; }
+.home-hero-shade { background: linear-gradient(90deg, color-mix(in oklab, var(--home-overlay) 98%, transparent) 0%, color-mix(in oklab, var(--home-overlay) 94%, transparent) 42%, color-mix(in oklab, var(--home-overlay) 62%, transparent) 75%, color-mix(in oklab, var(--home-overlay) 28%, transparent) 100%); }
 .home-serif { font-family: 'Playfair Display', serif; font-weight: 400; font-style: italic; }
 .home-eyebrow { color: var(--muted-foreground); font-size: 11px; font-weight: 500; }
 .home-pill { border-radius: 999px; padding-inline: 23px; }
@@ -199,12 +200,12 @@
 .home-heading { font-size: 36px; line-height: 1.2; font-weight: 500; }
 .home-fact + .home-fact { border-left: 1px solid var(--border); }
 .home-story { height: 330px; }
-.home-story-shade { background: linear-gradient(0deg, color-mix(in oklab, var(--home-overlay) 96%, transparent), transparent 75%); }
-.home-story { --primary-foreground: oklch(0.97 0.003 255); }
-.home-arrow { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: var(--primary); color: var(--background); }
+.home-story-shade { background: linear-gradient(0deg, oklch(0.13 0.02 260 / 0.78), transparent 75%); }
+.home-story { --primary-foreground: oklch(0.97 0.003 255); box-shadow: 0 10px 28px color-mix(in oklab, var(--foreground) 10%, transparent); }
+.home-arrow { display: inline-flex; flex-shrink: 0; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: var(--primary); color: var(--primary-foreground); }
 .home-closing { border-radius: 24px 24px 0 0; }
 .home-closing > img { object-position: center 35%; }
-.home-closing-shade { background: color-mix(in oklab, var(--home-overlay) 90%, transparent); }
+.home-closing-shade { background: linear-gradient(135deg, color-mix(in oklab, var(--secondary) 96%, transparent), color-mix(in oklab, oklch(0.48 0.21 265) 92%, transparent)); }
 .homepage-calculator { border-top: 1px solid var(--border); }
 .homepage-calculator > div { min-height: 0; background-image: none; border: 0; }
 .homepage-calculator > div > div { padding: 24px 0 0; }
