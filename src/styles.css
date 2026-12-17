@@ -168,28 +168,29 @@
 
 /* Reference-inspired homepage; deliberately isolated from the public CMS theme. */
 .editorial-home {
-  --background: oklch(0.984 0.003 247.858);
+  --background: oklch(0.995 0.004 238);
   --foreground: oklch(0.21 0.04 265.75);
   --card: oklch(1 0 0);
   --card-foreground: var(--foreground);
-  --muted: oklch(0.961 0.014 263);
+  --muted: oklch(0.965 0.02 235);
   --muted-foreground: oklch(0.48 0.035 257);
   --primary: oklch(0.564 0.205 262.4);
   --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.564 0.205 262.4);
   --secondary-foreground: oklch(1 0 0);
-  --border: oklch(0.92 0.013 255.5);
+  --border: oklch(0.91 0.02 235);
   --input: var(--border);
   --ring: var(--secondary);
-  --accent: oklch(0.961 0.014 263);
+  --accent: oklch(0.9 0.045 225);
   --accent-foreground: var(--foreground);
   --home-overlay: oklch(1 0 0);
   font-family: 'Inter', sans-serif;
   letter-spacing: 0;
 }
 .editorial-home h1, .editorial-home h2, .editorial-home h3 { letter-spacing: 0; }
+.editorial-home { background: linear-gradient(180deg, oklch(1 0 0), var(--background) 42%, oklch(1 0 0)); }
 .home-width { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
-.home-hero { min-height: 555px; }
+.home-hero { min-height: 555px; background: linear-gradient(180deg, oklch(0.965 0.025 235), oklch(1 0 0)); }
 .home-hero > img { object-position: 80% center; opacity: 0.55; }
 .home-hero-shade { background: linear-gradient(90deg, color-mix(in oklab, var(--home-overlay) 98%, transparent) 0%, color-mix(in oklab, var(--home-overlay) 94%, transparent) 42%, color-mix(in oklab, var(--home-overlay) 62%, transparent) 75%, color-mix(in oklab, var(--home-overlay) 28%, transparent) 100%); }
 .home-serif { font-family: 'Playfair Display', serif; font-weight: 400; font-style: italic; }
